@@ -1,2 +1,2 @@
 # Higher-or-Lower
-A beginner-friendly Python **Higher or Lower** console game where players guess which public figure has more followers. The game uses random data selection, tracks the player’s score, and ends when an incorrect guess is made, demonstrating core Python logic and control flow.
+This is a simple Higher or Lower console game built in Python. The player is shown two public figures and must guess who has more social media followers. Each correct guess increases the score, and the game continues until an incorrect choice is made. This project is beginner-level and focuses on core Python concepts such as loops, conditionals, dictionaries, random selection, and user input.
